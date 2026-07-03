@@ -121,4 +121,4 @@ src/
 
 ## 👤 Author
 
-H M Abhishek — [GitHub](https://github.com/HMAbhishekk)
+Pragna A
